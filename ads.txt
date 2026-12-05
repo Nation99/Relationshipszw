@@ -1,3 +1,5 @@
+adswine.com, ae04815f-3a22-47fc-9c6a-f65219d7dbd7, DIRECT
+
 # SOVRN
 lijit.com, 364943, DIRECT, fafdf38b16bf6b2b #SOVRN
 lijit.com, 364943-eb, DIRECT, fafdf38b16bf6b2b #SOVRN
